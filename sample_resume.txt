@@ -1,0 +1,22 @@
+Kumar
+Electronics and Communication Engineering Student
+
+Summary:
+ECE student with hands-on experience across embedded systems, software
+development, and signal processing. Comfortable building end-to-end
+projects from hardware interfacing to application software.
+
+Skills:
+Python, C++, Git, Linux, embedded systems, signal processing, MATLAB,
+data analysis, pandas, numpy
+
+Projects:
+- Built a Windows desktop voice assistant in Python using local LLMs via
+  Ollama, with a modular action-router architecture.
+- Developed a CLI-based coding practice platform with an automated
+  grading pipeline.
+- Implemented an audio denoising pipeline using spectral subtraction
+  techniques from DSP coursework.
+
+Education:
+B.E. Electronics and Communication Engineering (in progress)

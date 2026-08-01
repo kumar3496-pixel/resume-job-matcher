@@ -1,0 +1,27 @@
+Job Title: Machine Learning Engineer (Entry Level)
+
+We're looking for a Machine Learning Engineer to join our applied AI team.
+
+Responsibilities:
+- Build and deploy machine learning models for production use cases
+- Work with large datasets using Python, pandas, and numpy
+- Develop and maintain REST APIs to serve models using Flask or FastAPI
+- Collaborate with the data engineering team on ETL pipelines
+- Write unit tests and participate in code reviews
+- Use Docker and Kubernetes for containerized deployments
+- Deploy services to AWS
+
+Requirements:
+- Strong proficiency in Python
+- Experience with scikit-learn, PyTorch, or TensorFlow
+- Understanding of NLP or computer vision fundamentals
+- Familiarity with SQL and relational databases
+- Experience with Git and CI/CD pipelines
+- Excellent communication and collaboration skills
+- Bachelor's degree in Computer Science, Electrical Engineering, or a
+  related field
+
+Nice to have:
+- Experience with cloud platforms (AWS, GCP, or Azure)
+- Familiarity with Agile/Scrum development practices
+- Exposure to microservices architecture
